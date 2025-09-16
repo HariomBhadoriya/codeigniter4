@@ -1,14 +1,17 @@
-<?= $this->extend('layout/main') ?>
-<?= $this->section('content') ?>
+
 
 <style>
-    body {
+    * {
+        box-sizing: border-box;
         margin: 0;
         padding: 0;
+    }
+
+    body {
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+        background: linear-gradient(120deg, #8EC5FC, #E0C3FC);
         min-height: 100vh;
-        /* display: flex; */
+        display: flex;
         align-items: center;
         justify-content: center;
         animation: fadeIn 1s ease-in;
@@ -20,82 +23,101 @@
     }
 
     .login-container {
-        background-color: rgba(255, 255, 255, 0.95);
-        padding: 35px 45px;
+        background-color: #fff;
+        padding: 40px 30px;
         border-radius: 12px;
-        width: 320px;
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-        transition: transform 0.3s ease;
+        max-width: 400px;
+        width: 90%;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        transition: box-shadow 0.3s ease;
     }
 
     .login-container:hover {
-        transform: scale(1.02);
+        box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
     }
 
     h2 {
         text-align: center;
-        color: #333;
-        margin-bottom: 25px;
+        color: #222;
+        font-size: 24px;
+        margin-bottom: 30px;
     }
 
     label {
         font-weight: 600;
         color: #444;
+        display: block;
+        margin-bottom: 6px;
     }
 
     input[type="email"],
     input[type="password"] {
         width: 100%;
-        padding: 10px;
-        margin-top: 6px;
-        margin-bottom: 18px;
+        padding: 12px;
+        margin-bottom: 20px;
         border: 1px solid #ccc;
-        border-radius: 6px;
-        transition: border-color 0.3s;
+        border-radius: 8px;
+        font-size: 15px;
+        transition: border 0.3s ease;
     }
 
     input[type="email"]:focus,
     input[type="password"]:focus {
-        border-color: #007bff;
+        border-color: #6C63FF;
         outline: none;
+        box-shadow: 0 0 5px rgba(108, 99, 255, 0.4);
     }
 
     input[type="submit"] {
         width: 100%;
-        padding: 12px;
-        background: linear-gradient(to right, #007bff, #0056b3);
+        padding: 14px;
+        background: linear-gradient(to right, #6C63FF, #4E54C8);
         border: none;
         color: white;
         font-weight: bold;
-        border-radius: 6px;
+        font-size: 16px;
+        border-radius: 8px;
         cursor: pointer;
-        transition: background 0.3s;
+        transition: background 0.3s ease;
     }
 
     input[type="submit"]:hover {
-        background: linear-gradient(to right, #0056b3, #003f7f);
+        background: linear-gradient(to right, #4E54C8, #2B2E4A);
+    }
+
+    .error, .success {
+        text-align: center;
+        font-weight: 500;
+        margin-bottom: 20px;
     }
 
     .error {
-        color: red;
-        margin-bottom: 15px;
-        text-align: center;
+        color: #D8000C;
+    }
+
+    .success {
+        color: #4F8A10;
     }
 
     .signup-link {
         text-align: center;
-        margin-top: 20px;
+        margin-top: 25px;
+        font-size: 14px;
     }
 
     .signup-link a {
-        color: #007bff;
+        color: #6C63FF;
         text-decoration: none;
+        font-weight: bold;
+        transition: color 0.2s ease;
     }
 
     .signup-link a:hover {
+        color: #4E54C8;
         text-decoration: underline;
     }
 </style>
+
 
 <div class="login-container">
     <h2>Login</h2>
@@ -128,4 +150,3 @@
     </div>
 </div>
 
-<?= $this->endSection() ?>

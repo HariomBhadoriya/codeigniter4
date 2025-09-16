@@ -21,4 +21,16 @@
             <div class="alert alert-danger">
                 <?= esc(session()->get('error')) ?>
             </div>
-        <?php endif; ?> --> 
+        <?php endif; ?> 
+         /* <div class="mb-3">
+                <label for="category" class="form-label">Category</label>
+                <select id="category" name="category" class="form-select" required>
+                    <option value="" disabled selected>Select a category</option>
+                    <option value="DSA" <?php echo old('category') == 'DSA' ? 'selected' : '' ?>>DSA</option>
+                    <option value="PYTHON" <?php echo old('category') == 'PYTHON' ? 'selected' : '' ?>>Python</option>
+                    <option value="JAVA" <?php echo old('category') == 'JAVA' ? 'selected' : '' ?>>Java</option>
+                    <option value="HACKING" <?php echo old('category') == 'HACKING' ? 'selected' : '' ?>>Hacking</option>
+                    <option value="MATH" <?php echo old('category') == 'MATH' ? 'selected' : '' ?>>Math</option>
+                    <option value="ENGLISH" <?php echo old('category') == 'ENGLISH' ? 'selected' : '' ?>>English</option>
+                </select>
+            </div> */

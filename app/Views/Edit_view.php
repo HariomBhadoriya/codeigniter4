@@ -40,15 +40,15 @@
         </div>
         <div class="form-group">
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" value="<?= esc($user['email'] ?? '') ?>" required>
+            <input type="email" id="email" name="email" value="<?= esc($user['email'] ?? '') ?>" >
         </div>
         <div class="form-group">
             <label for="mobileNumber">Mobile Number</label>
-            <input type="text" id="mobileNumber" name="mobileNumber" value="<?= esc($user['mobileNumber'] ?? '') ?>" maxlength="15" required>
+            <input type="text" id="mobileNumber" name="mobileNumber" value="<?= esc($user['mobileNumber'] ?? '') ?>" maxlength="15" >
         </div>
         <button type="submit">Done</button>
     </form>
 
-    <a href="<?= site_url('dashboard') ?>"> <button> Back</button> </a>
+    <a href="<?= site_url('user_dashboard') ?>"> <button> Back</button> </a>
 </body>
 </html>

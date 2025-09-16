@@ -1,7 +1,9 @@
+<?= $this->extend('layout/main2') ?>
+<?= $this->section('content') ?>
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Dashboard</title>
+  <title>Admin Dashboard</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -10,129 +12,146 @@
     body {
       margin: 0;
       padding: 0;
-    }
-
-    .d-flex {
-      display: flex;
-       border:50%;
-    }
-
-    .sidebar {
-      border-radius:10px;
-      width: 15vw;
-      height: 90vh;
-      background-color: #343a40;
-      color: white;
-      padding: 20px;
-    }
-
-    .sidebar .profile {
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .sidebar .profile img {
-      width: 100px;
-      height: 100px;
-      border-radius: 50%;
-    }
-
-    .sidebar a {
-      color: white;
-      text-decoration: none;
-      display: block;
-      margin-bottom: 10px;
+      font-family: 'Segoe UI', sans-serif;
     }
 
     .content {
-      flex-grow: 1;
       padding: 20px;
+      padding-left: 200px;
+      margin-top: 100px;
     }
 
-    .carousel-inner {
-      height: 500px;
+    .card-icon {
+      font-size: 1.8rem;
+      color: #0d6efd;
+      margin-right: 10px;
     }
 
-    .carousel-inner img {
-      object-fit: cover;
-      height: 100%;
+    .quick-actions .btn {
+      margin-right: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card-stats {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stat-number {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding-left: 0;
+      }
     }
   </style>
 </head>
 <body class="bg-light">
 
-<div class="d-flex flex-row-reverse pt-40 ">
-  
-  <div class="sidebar pt-4">
-    <div class="profile">
-      <img src="images/img5.jpg" alt="Profile Picture">
-      <h5>Hariom</h5>
-    </div>
-    <nav>
-      <ul class="list-unstyled">
-        <li><a href="<?= base_url('contact') ?>">Contact Us</a></li>
-        <!-- <li><a href="<?= base_url('register') ?>">Sign up</a></li> -->
-        <li><a href="<?= base_url('changePass/changePassword') ?>">Change Password</a></li>
-        <li><a href="<?= base_url('editProfile') ?>">Profile</a></li>
-        <li><a href="<?= base_url('logout') ?>" class="btn btn-danger">Logout</a></li>
-      </ul>
-    </nav>
+<div class="content">
+
+  <!-- Welcome Section -->
+  <div class="text-center mb-5">
+    <h2>Welcome, <?= esc(session()->get('username')) ?> 👋</h2>
+    <p class="text-muted">Here’s what’s happening with your platform today.</p>
   </div>
-  <div class="content">
-   
 
-   
-    <div class="text-center mb-4">
-      <h2>Welcome to your dashboard, <?= esc(session()->get('username')) ?>!</h2>
-    </div>
-
-   
-    <div class="row">
-      <div class="col mb-3">
-        <div class="card">
-          <div class="card-body">
-            <h5 class="card-title">Your Details</h5>
-            <p><strong>Name:</strong> <?= esc(session()->get('username')) ?></p>
-            <p><strong>Email:</strong> <?= esc(session()->get('email')) ?></p>
+  <!-- Quick Stats -->
+  <div class="row mb-4">
+    <div class="col-md-3">
+      <div class="card text-white bg-primary mb-3">
+        <div class="card-body card-stats">
+          <div><i class="fas fa-users card-icon"></i></div>
+          <div>
+            <div class="stat-number">120</div>
+            <div>Users</div>
           </div>
         </div>
       </div>
     </div>
-
-    <!-- <footer class="bg-dark text-white pt-4 pb-2">
-  <div class="container text-center text-md-left">
-    <div class="row">
-
-      <div class="col-md-4 mb-4">
-        <h5 class="text-uppercase">About Us</h5>
-        <p>
-          We build secure and scalable web applications with a focus on performance and user experience.
-        </p>
+    <div class="col-md-3">
+      <div class="card text-white bg-success mb-3">
+        <div class="card-body card-stats">
+          <div><i class="fas fa-video card-icon"></i></div>
+          <div>
+            <div class="stat-number">45</div>
+            <div>Videos</div>
+          </div>
+        </div>
       </div>
-
-      <div class="col-md-4 mb-4">
-        <h5 class="text-uppercase">Quick Links</h5>
-        <ul class="list-unstyled">
-          <li><a href="#" class="text-white">Home</a></li>
-          <li><a href="#" class="text-white">Services</a></li>
-          <li><a href="#" class="text-white">Contact</a></li>
-          <li><a href="#" class="text-white">Privacy Policy</a></li>
-        </ul>
+    </div>
+    <div class="col-md-3">
+      <div class="card text-white bg-warning mb-3">
+        <div class="card-body card-stats">
+          <div><i class="fas fa-book card-icon"></i></div>
+          <div>
+            <div class="stat-number">8</div>
+            <div>Courses</div>
+          </div>
+        </div>
       </div>
-      <div class="col-md-4 mb-4">
-        <h5 class="text-uppercase">Contact</h5>
-        <p>Email: Hariom123@example.com</p>
-        <p>Phone: +91 1234567890</p>
-        <p>Location: Gormi, MP, India</p>
+    </div>
+    <div class="col-md-3">
+      <div class="card text-white bg-danger mb-3">
+        <div class="card-body card-stats">
+          <div><i class="fas fa-clock card-icon"></i></div>
+          <div>
+            <div class="stat-number">340h</div>
+            <div>Watch Time</div>
+          </div>
+        </div>
       </div>
-
     </div>
   </div>
 
-  <div class="text-center py-3 border-top border-secondary">
-     2025 ROPS CONSULTANCY SERVICES. All rights reserved.
+  <!-- User Details -->
+  <div class="row mb-4">
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title"><i class="fas fa-user-circle me-2"></i>Your Details</h5>
+          <p><strong>Name:</strong> <?= esc(session()->get('username')) ?></p>
+          <p><strong>Email:</strong> <?= esc(session()->get('email')) ?></p>
+          <p><strong>Last Login:</strong> <?= esc(session()->get('last_login') ?? 'N/A') ?></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="col-md-6">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title"><i class="fas fa-bolt me-2"></i>Quick Actions</h5>
+          <div class="quick-actions">
+            <a href="<?= base_url('admin_dashboard/upload') ?>" class="btn btn-outline-primary"><i class="fas fa-upload"></i> Upload Video</a>
+            <a href="<?= base_url('courses') ?>" class="btn btn-outline-success"><i class="fas fa-book-open"></i> Manage Courses</a>
+            <a href="<?= base_url('tutorials') ?>" class="btn btn-outline-secondary"><i class="fas fa-video"></i> View Tutorials</a>
+            <a href="<?= base_url('admin_dashboard/settings') ?>" class="btn btn-outline-dark"><i class="fas fa-cog"></i> Settings</a>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-</footer>-->
+
+  <!-- Recent Activity -->
+  <div class="card shadow-sm mb-4">
+    <div class="card-body">
+      <h5 class="card-title"><i class="fas fa-history me-2"></i>Recent Activity</h5>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">✅ New video "<strong>Intro to PHP</strong>" uploaded</li>
+        <li class="list-group-item">👥 3 new users registered</li>
+        <li class="list-group-item">📌 Course "<strong>Web Development</strong>" updated</li>
+        <li class="list-group-item">🔄 You changed your account password</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
 
 </body>
 </html>
+<?= $this->endSection() ?>

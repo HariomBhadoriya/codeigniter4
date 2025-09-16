@@ -1,101 +1,128 @@
-<?= $this->extend('layout/main') ?>
-<?= $this->section('content') ?>
+
 
 <!DOCTYPE html>
 <html>
 <head>
     <title>Admin Registration</title>
     <style>
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #74ebd5, #ACB6E5);
-            min-height: 100vh;
-            /* display: flex; */
-            align-items: center;
-            justify-content: center;
-        }
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
 
-        .register-container {
-            background-color: rgba(255, 255, 255, 0.95);
-            padding: 35px 45px;
-            border-radius: 12px;
-            width: 620px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-            transition: transform 0.3s ease;
-        }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(120deg, #8EC5FC, #E0C3FC);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: fadeIn 1s ease-in;
+    }
 
-        .register-container:hover {
-            transform: scale(1.02);
-        }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(15px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
 
-        h2 {
-            text-align: center;
-            color: #333;
-            margin-bottom: 25px;
-        }
+    .register-container {
+        background-color: #fff;
+        padding: 40px 35px;
+        border-radius: 16px;
+        max-width: 650px;
+        width: 90%;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+        transition: box-shadow 0.3s ease;
+    }
 
-        label {
-            font-weight: 600;
-            color: #444;
-        }
+    .register-container:hover {
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.25);
+    }
 
-        input[type="text"],
-        input[type="email"],
-        input[type="password"] {
-            width: 100%;
-            padding: 10px;
-            margin-top: 6px;
-            margin-bottom: 18px;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            transition: border-color 0.3s;
-        }
+    h2 {
+        text-align: center;
+        color: #222;
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
 
-        input[type="text"]:focus,
-        input[type="email"]:focus,
-        input[type="password"]:focus {
-            border-color: #007bff;
-            outline: none;
-        }
+    label {
+        font-weight: 600;
+        color: #444;
+        margin-bottom: 6px;
+        display: block;
+    }
 
-        button {
-            width: 100%;
-            padding: 12px;
-            background: linear-gradient(to right, #007bff, #0056b3);
-            border: none;
-            color: white;
-            font-weight: bold;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background 0.3s;
-        }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 15px;
+        transition: border-color 0.3s ease;
+    }
 
-        button:hover {
-            background: linear-gradient(to right, #0056b3, #003f7f);
-        }
+    input:focus {
+        border-color: #6C63FF;
+        outline: none;
+        box-shadow: 0 0 5px rgba(108, 99, 255, 0.4);
+    }
 
-        .error {
-            color: red;
-            margin-bottom: 15px;
-            text-align: center;
-        }
+    button {
+        width: 100%;
+        padding: 14px;
+        background: linear-gradient(to right, #6C63FF, #4E54C8);
+        border: none;
+        color: white;
+        font-weight: bold;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
 
-        .login-link {
-            text-align: center;
-            margin-top: 20px;
-        }
+    button:hover {
+        background: linear-gradient(to right, #4E54C8, #2B2E4A);
+    }
 
-        .login-link a {
-            color: #007bff;
-            text-decoration: none;
-        }
+    .error,
+    .success {
+        text-align: center;
+        font-weight: 500;
+        margin-bottom: 20px;
+    }
 
-        .login-link a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    .error {
+        color: #D8000C;
+    }
+
+    .success {
+        color: #4F8A10;
+    }
+
+    .login-link {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 14px;
+    }
+
+    .login-link a {
+        color: #6C63FF;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.2s ease;
+    }
+
+    .login-link a:hover {
+        color: #4E54C8;
+        text-decoration: underline;
+    }
+</style>
+
 </head>
 <body>
     <div class="register-container">
@@ -137,4 +164,3 @@
 </body>
 </html>
 
-<?= $this->endSection() ?>

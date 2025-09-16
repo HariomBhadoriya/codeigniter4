@@ -14,7 +14,7 @@ class Home extends BaseController
     }
     // public function index2()
     // {
-    //     return view('tutorials');
+    //     return view('demos_view');
     // }
 
 }

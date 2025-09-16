@@ -26,6 +26,8 @@
         width: 320px;
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
         transition: transform 0.3s ease;
+        margin-left:580px;
+        margin-top: 90px;
     }
 
     .login-container:hover {
@@ -102,7 +104,7 @@
 </style>
 
 <div class="login-container">
-    <h2>Login</h2>
+    <h2> User Login</h2>
 
     <?php if(session()->getFlashdata('error')): ?>
         <div class="error">

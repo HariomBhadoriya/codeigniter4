@@ -65,7 +65,7 @@
                     <div class="video-card-body">
                         <div>
                             <h5><?= esc($video['title']) ?></h5>
-                            <p>Type: <?= $video['is_premium'] ? 'Premium' : 'Free' ?></p>
+                            <p>Type: <?= $video['is_premium'] ? 'Premium' : 'Demo' ?></p>
                             <p>Views: <?= number_format(esc($video['views'])) ?></p>
                             <p>Duration: <?= number_format(esc($video['duration'])) ?> min</p>
                         </div>

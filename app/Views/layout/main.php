@@ -2,110 +2,134 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $title ?? 'My App' ?></title>
-
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7fa;
+        * {
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fa;
+            min-height: 100vh;
         }
 
         nav {
-            background: linear-gradient(to right, #0083b0, #00b4db);
-            padding: 15px 30px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            background: #fff;
+            padding: 1rem 1.5rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
 
-        nav a {
-            color: white;
-            margin-right: 20px;
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2563eb;
             text-decoration: none;
+        }
+
+        .navbar-brand:hover {
+            color: #1e40af;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-link {
+            color: #4b5563;
             font-weight: 500;
+            text-decoration: none;
             transition: color 0.3s ease;
         }
 
-        nav a:hover {
-            color: #ffe082;
+        .nav-link:hover {
+            color: #2563eb;
         }
 
         .nav-icon {
-            margin-right: 8px;
+            margin-right: 0.5rem;
+        }
+
+        .btn-signup {
+            background: #2563eb;
+            color: #fff;
+            padding: 0.5rem 1.25rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .btn-signup:hover {
+            background: #1e40af;
+            color: #fff;
         }
 
         .content-wrapper {
-            padding: 40px 20px;
-            max-width: 960px;
-            margin: auto;
+            
+            margin: 2rem auto;
+            padding: 0 1rem;
         }
 
         @media (max-width: 576px) {
-            nav {
-                text-align: center;
+            .navbar-container {
+                flex-wrap: wrap;
+                gap: 1rem;
             }
 
-            nav a {
-                display: block;
-                margin: 10px 0;
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .nav-link {
+                font-size: 0.9rem;
+            }
+
+            .btn-signup {
+                padding: 0.4rem 1rem;
             }
 
             .content-wrapper {
-                padding: 20px 10px;
+                padding: 1rem;
             }
         }
     </style>
 </head>
 <body>
-
-<!-- <nav>
-    <a href="<?= base_url('register') ?>"><i class="fas fa-user-plus nav-icon"></i>Register</a>
-    <a href="<?= base_url('login') ?>"><i class="fas fa-sign-in-alt nav-icon"></i>Login</a>
-    <a href="<?= base_url('contact') ?>"><i class="fas fa-envelope nav-icon"></i>Contact</a>
-</nav> -->
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <div class="container-fluid">
-        <!-- Left-aligned nav links -->
-        <div class="navbar-nav">
-            <a class="nav-link" href="<?= base_url('admin/register') ?>">
-                <i class="fas fa-user-plus nav-icon"></i> Register
-            </a>
-            <a class="nav-link" href="<?= base_url('admin/login') ?>">
-                <i class="fas fa-sign-in-alt nav-icon"></i> Login
-            </a>
-            <a class="nav-link" href="<?= base_url('contact') ?>">
-                <i class="fas fa-envelope nav-icon"></i> Contact
-            </a>
-        </div>
-
-    
-        <div class="navbar-nav ms-auto align-items-center">
-            <div class="d-flex align-items-center me-3">
-                <img src="<?= base_url('images/img5.jpg') ?>" alt="Profile Picture" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; margin-right: 10px;">
-                <div>
-                    <!-- <h6 class="mb-0">Hariom</h6> -->
-                    <small><a href="<?= base_url('profile') ?>" class="text-decoration-none">Profile</a></small>
-                </div>
+    <nav>
+        <div class="navbar-container">
+            <a href="<?= base_url() ?>" class="navbar-brand">LearnEasy</a>
+            <div class="nav-links">
+                 <a class="nav-link" href="<?= base_url('home') ?>"><i class="fas fa-home nav-icon"></i>home</a>
+                <a class="nav-link" href="<?= base_url('courses') ?>"><i class="fas fa-book nav-icon"></i>Courses</a>
+                <a class="nav-link" href="<?= base_url('demo') ?>"><i class="fas fa-video nav-icon"></i>Videos</a>
+                <a class="nav-link" href="<?= base_url('about') ?>"><i class="fas fa-info-circle nav-icon"></i>About Us</a>
+                <a class="nav-link" href="<?= base_url('contact') ?>"><i class="fas fa-envelope nav-icon"></i>Contact</a>
+                <a class="nav-link" href="<?= base_url('login') ?>"><i class="fas fa-sign-in-alt nav-icon"></i>Log In</a>
+                <a class="nav-link btn-signup" href="<?= base_url('register') ?>"><i class="fas fa-user-plus nav-icon"></i>Sign Up</a>
             </div>
-            <a class="nav-link" href="<?= base_url('admin/logout') ?>">
-                <i class="fas fa-sign-out-alt nav-icon"></i> Logout
-            </a>
         </div>
+    </nav>
+
+    <div class="content-wrapper">
+        <?= $this->renderSection('content') ?>
     </div>
-</nav>
 
-
-<div class="content-wrapper">
-    <?= $this->renderSection('content') ?>
-</div>
-
-<!-- Bootstrap JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

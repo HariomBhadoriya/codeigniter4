@@ -1,0 +1,291 @@
+DEBUG - 2025-07-29 06:34:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 06:35:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 06:35:07 --> Courses fetched: Array
+(
+    [0] => Array
+        (
+            [course_id] => 1
+            [title] => Web Development
+            [description] => Learn full-stack web development with HTML, CSS, JavaScript, and Node.js.
+            [instructor] => John Doe
+            [price] => 199.00
+            [category] => Programming
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [1] => Array
+        (
+            [course_id] => 2
+            [title] => Data Structures & Algorithms
+            [description] => Master DSA for coding interviews with Python and Java.
+            [instructor] => Jane Smith
+            [price] => 249.00
+            [category] => Programming
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [2] => Array
+        (
+            [course_id] => 3
+            [title] => Ethical Hacking
+            [description] => Learn cybersecurity and ethical hacking techniques.
+            [instructor] => Alex Brown
+            [price] => 299.00
+            [category] => Security
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [3] => Array
+        (
+            [course_id] => 4
+            [title] => ENGLISH
+            [description] => Learn communication.
+            [instructor] => Alex Brown
+            [price] => 299.00
+            [category] => Language
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+)
+
+DEBUG - 2025-07-29 06:38:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 06:38:23 --> Courses fetched: Array
+(
+    [0] => Array
+        (
+            [course_id] => 1
+            [title] => Web Development
+            [description] => Learn full-stack web development with HTML, CSS, JavaScript, and Node.js.
+            [instructor] => John Doe
+            [price] => 199.00
+            [category] => Programming
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [1] => Array
+        (
+            [course_id] => 2
+            [title] => Data Structures & Algorithms
+            [description] => Master DSA for coding interviews with Python and Java.
+            [instructor] => Jane Smith
+            [price] => 249.00
+            [category] => Programming
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [2] => Array
+        (
+            [course_id] => 3
+            [title] => Ethical Hacking
+            [description] => Learn cybersecurity and ethical hacking techniques.
+            [instructor] => Alex Brown
+            [price] => 299.00
+            [category] => Security
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [3] => Array
+        (
+            [course_id] => 4
+            [title] => ENGLISH
+            [description] => Learn communication.
+            [instructor] => Alex Brown
+            [price] => 299.00
+            [category] => Language
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+)
+
+DEBUG - 2025-07-29 06:43:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 06:43:54 --> Courses fetched: Array
+(
+    [0] => Array
+        (
+            [course_id] => 1
+            [title] => Web Development
+            [description] => Learn full-stack web development with HTML, CSS, JavaScript, and Node.js.
+            [instructor] => John Doe
+            [price] => 199.00
+            [category] => Programming
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [1] => Array
+        (
+            [course_id] => 2
+            [title] => Data Structures & Algorithms
+            [description] => Master DSA for coding interviews with Python and Java.
+            [instructor] => Jane Smith
+            [price] => 249.00
+            [category] => Programming
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [2] => Array
+        (
+            [course_id] => 3
+            [title] => Ethical Hacking
+            [description] => Learn cybersecurity and ethical hacking techniques.
+            [instructor] => Alex Brown
+            [price] => 299.00
+            [category] => Security
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+    [3] => Array
+        (
+            [course_id] => 4
+            [title] => ENGLISH
+            [description] => Learn communication.
+            [instructor] => Alex Brown
+            [price] => 299.00
+            [category] => Language
+            [created_at] => 2025-07-26 17:09:03
+            [updated_at] => 2025-07-26 17:09:03
+            [enrolled_users] => 
+        )
+
+)
+
+DEBUG - 2025-07-29 07:01:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:01:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:01:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:01:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:01:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:01:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:03:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:04:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:04:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:04:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:04:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:06:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:17:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:17:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:17:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:18:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:18:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:19:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:19:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:20:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:21:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:22:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:22:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:23:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:27:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-29 07:27:28 --> Video uploaded: uploads/videos/1753774047_629fb94d38edafdbba12.mp4
+DEBUG - 2025-07-29 07:27:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:16 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:22 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:26 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:32 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:39 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:41 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:50 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:28:57 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:28:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:29:31 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:29:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-29 07:29:34 --> [DEPRECATED] Creation of dynamic property App\Controllers\Superadmin::$db is deprecated in APPPATH\Controllers\Superadmin.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Superadmin->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-29 07:29:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

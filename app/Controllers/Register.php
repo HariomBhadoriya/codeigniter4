@@ -2,7 +2,7 @@
 
 namespace App\Controllers;
 
-use App\Models\AdminModel;
+use App\Models\UserModel;
 
 class Register extends BaseController
 {
@@ -30,7 +30,7 @@ class Register extends BaseController
             return view('register_view', ['validation' => $validation]);
         }
 
-        $model = new AdminModel();
+        $model = new UserModel();
 
         $model->save([
             'firstName'     => $this->request->getPost('firstName'),
@@ -48,4 +48,4 @@ class Register extends BaseController
     {
         return "Registration successful!";
     }
-}
+} 
